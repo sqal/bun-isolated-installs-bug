@@ -1,0 +1,9 @@
+{
+  "name": "workspace-root",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.2.22",
+  "workspaces": [
+    "app"
+  ]
+}

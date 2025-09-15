@@ -1,0 +1,11 @@
+{
+  "name": "app",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "elysia": "1.4.5"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
